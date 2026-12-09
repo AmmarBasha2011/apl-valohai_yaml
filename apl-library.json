@@ -1,20 +1,20 @@
 {
-  "name": "valohai_yaml",
-  "package": "valohai-yaml",
-  "version": "1.0.0",
-  "title": "مكتبة valohai_yaml — مكتبة valohai_yaml للغة APL للغة APL",
-  "description": "مكتبة valohai_yaml للغة APL. كلمات عربية للغة APL تلف حزمة valohai_yaml.",
-  "entry": "valohai_yaml_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "valohai-yaml"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "valohai_yaml"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-valohai_yaml"
+ "name": "valohai_yaml",
+ "package": "valohai-yaml",
+ "version": "1.0.0",
+ "title": "مكتبة valohai_yaml للغة APL",
+ "description": "مكتبة valohai_yaml للغة APL. كلمات عربية للغة APL تلف حزمة valohai_yaml.",
+ "entry": "valohai_yaml_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "valohai-yaml"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "valohai_yaml"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-valohai_yaml"
 }
